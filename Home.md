@@ -31,6 +31,6 @@ curl -i -H "Accept: application/json" -H "Content-Type: application/json" -X GET
 done <<< "$list"
 
 
-
+https://docs.delphix.com/docs/reference/web-service-api-guide/so-you-want-to-work-with-delphix-apis/json-parsing
 
 
