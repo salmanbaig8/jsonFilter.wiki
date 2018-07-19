@@ -33,4 +33,5 @@ done <<< "$list"
 
 https://docs.delphix.com/docs/reference/web-service-api-guide/so-you-want-to-work-with-delphix-apis/json-parsing
 
+awk -F '[][]' '{print $1}' tmp1.json |awk '{gsub("}," , "\n")} 1' | sed -e s'/{//g' -e 's/}//g' | awk -F "," '{print $1,$3,$4,$6}'
 
